@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<Factura version="1.0" fecha="2025-04-24">
+   <Informacion>
+      <Folio>1</Folio>
+      <Fecha>2025-04-24 17:42:46</Fecha>
+      <Subtotal>1750.0</Subtotal>
+      <IVA>175.0</IVA>
+      <Total>1925.0</Total>
+   </Informacion>
+   <Cliente>
+      <Nombre>Agapito López Caste </Nombre>
+      <RFC>demo12345678</RFC>
+      <Direccion>Fray Fernando numero 12 </Direccion>
+   </Cliente>
+   <Conceptos>
+      <Concepto>
+         <Descripcion>Martillo de cabeza grande</Descripcion>
+         <Cantidad>7</Cantidad>
+         <PrecioUnitario>250.0</PrecioUnitario>
+         <Importe>1750.0</Importe>
+      </Concepto>
+   </Conceptos>
+</Factura>
