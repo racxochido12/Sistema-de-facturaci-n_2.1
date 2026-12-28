@@ -14,9 +14,8 @@ Este es un sistema de facturación completo desarrollado en Python con PyQt5, di
 
 ## Requisitos
 
-- Python 3.6 o superior
-- PyQt5
-- ReportLab (para generación de PDF)
+- Python 3.8 o superior (probado con Python 3.13)
+- PyQt5 y ReportLab (se instalan con `requirements.txt`)
 
 ## Instalación
 
@@ -24,7 +23,7 @@ Este es un sistema de facturación completo desarrollado en Python con PyQt5, di
 2. Instala las dependencias necesarias:
 
 ```
-pip install PyQt5 reportlab
+pip install -r requirements.txt
 ```
 
 3. Ejecuta el programa:
@@ -33,13 +32,15 @@ pip install PyQt5 reportlab
 python main.py
 ```
 
+La primera vez se crea sola la base de datos `facturacion.db`. Esa base, las facturas exportadas (`factura_*.pdf`, `factura_*.xml`) y la carpeta `config/` con la configuración de correo se quedan en tu computadora: el archivo `.gitignore` evita que se suban a GitHub.
+
 ## Estructura del Proyecto
 
 - **assets/**: Recursos gráficos (logo, imágenes)
 - **db/**: Módulo de base de datos
 - **ui/**: Interfaces de usuario
 - **utils/**: Utilidades (generación de PDF, XML, envío de correos)
-- **config/**: Archivos de configuración
+- **config/**: Configuración de correo (se crea al usar el programa; no se sube a GitHub)
 - **main.py**: Punto de entrada principal
 
 ## Uso

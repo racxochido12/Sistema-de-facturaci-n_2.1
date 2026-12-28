@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Datos locales del programa: se crean al usarlo y no se suben
+facturacion.db
+factura_*.pdf
+factura_*.xml
+config/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
